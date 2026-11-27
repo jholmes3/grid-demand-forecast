@@ -2,7 +2,7 @@
 
 Forecasts hourly electricity demand for the TVA using public grid data and regional weather and compares the results against the TVA's own day-ahead forecasts.
 
-Status: In progress. The data pipeline and exploratory analysis are complete. Modeling is underway.
+Status: In progress. Data pipeline, exploratory analysis and modeling complete. Dashboard in now in progress.
 
 ## Data
 - **Electricity demand and TVA's day-ahead forecast**, hourly, 2019–2026, from the U.S. Energy Information Administration Open Data API
